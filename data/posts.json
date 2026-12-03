@@ -154,5 +154,16 @@
   {"id":"20261202-1430","date":"2026-12-02","time":"14:30","dow":3,"hol":false,"entry":40,"shop":null,"src":"api","tid":"2127998861159624763"},
   {"id":"20261202-1535","date":"2026-12-02","time":"15:35","dow":3,"hol":false,"entry":30,"shop":null,"src":"api","tid":"2128015795511022026"},
   {"id":"20261202-1545","date":"2026-12-02","time":"15:45","dow":3,"hol":false,"entry":20,"shop":null,"src":"api","tid":"2128018263645036642"},
-  {"id":"20261202-1610","date":"2026-12-02","time":"16:10","dow":3,"hol":false,"entry":0,"shop":null,"src":"api","tid":"2128024657312010449"}
+  {"id":"20261202-1610","date":"2026-12-02","time":"16:10","dow":3,"hol":false,"entry":0,"shop":null,"src":"api","tid":"2128024657312010449"},
+  {"id":"20261203-1000","date":"2026-12-03","time":"10:00","dow":4,"hol":false,"entry":50,"shop":null,"src":"api","tid":"2128294319291510834"},
+  {"id":"20261203-1030","date":"2026-12-03","time":"10:30","dow":4,"hol":false,"entry":60,"shop":null,"src":"api","tid":"2128302310371795165"},
+  {"id":"20261203-1100","date":"2026-12-03","time":"11:00","dow":4,"hol":false,"entry":70,"shop":null,"src":"api","tid":"2128310325321896040"},
+  {"id":"20261203-1130","date":"2026-12-03","time":"11:30","dow":4,"hol":false,"entry":60,"shop":null,"src":"api","tid":"2128317476845084855"},
+  {"id":"20261203-1200","date":"2026-12-03","time":"12:00","dow":4,"hol":false,"entry":50,"shop":null,"src":"api","tid":"2128324735037755714"},
+  {"id":"20261203-1245","date":"2026-12-03","time":"12:45","dow":4,"hol":false,"entry":30,"shop":null,"src":"api","tid":"2128335284274389413"},
+  {"id":"20261203-1320","date":"2026-12-03","time":"13:20","dow":4,"hol":false,"entry":20,"shop":null,"src":"api","tid":"2128344198504149269"},
+  {"id":"20261203-1420","date":"2026-12-03","time":"14:20","dow":4,"hol":false,"entry":30,"shop":null,"src":"api","tid":"2128360131742269448"},
+  {"id":"20261203-1525","date":"2026-12-03","time":"15:25","dow":4,"hol":false,"entry":20,"shop":null,"src":"api","tid":"2128375878581367183"},
+  {"id":"20261203-1545","date":"2026-12-03","time":"15:45","dow":4,"hol":false,"entry":10,"shop":null,"src":"api","tid":"2128380566794109340"},
+  {"id":"20261203-1600","date":"2026-12-03","time":"16:00","dow":4,"hol":false,"entry":0,"shop":null,"src":"api","tid":"2128384181281652782"}
 ]
